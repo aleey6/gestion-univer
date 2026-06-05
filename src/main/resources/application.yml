@@ -1,0 +1,42 @@
+spring:
+  application:
+    name: gestion-universite
+
+  # ==============================
+  # DataSource PostgreSQL
+  # ==============================
+  datasource:
+    url: jdbc:postgresql://localhost:5432/gestion_universite_db
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+  # ==============================
+  # JPA / Hibernate
+  # ==============================
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: false
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+  # ==============================
+  # Ressources statiques Svelte
+  # ==============================
+  web:
+    resources:
+      static-locations: classpath:/static/
+      cache:
+        period: 3600
+
+# ==============================
+# Serveur
+# ==============================
+server:
+  port: 8080
+  error:
+    whitelabel:
+      enabled: false

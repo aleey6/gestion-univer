@@ -1,0 +1,21 @@
+import adapter from '@sveltejs/adapter-static';
+
+/** @type {import('@sveltejs/kit').Config} */
+const config = {
+    kit: {
+        adapter: adapter({
+            pages:       '../../main/resources/static',
+            assets:      '../../main/resources/static',
+            fallback:    'index.html',
+            precompress: false,
+            strict:      false
+        }),
+        paths: { base: '' },
+        prerender: {
+            handleHttpError: 'warn',
+            handleMissingId:  'warn'
+        }
+    }
+};
+
+export default config;
