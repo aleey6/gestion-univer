@@ -39,9 +39,9 @@
     });
 </script>
 
-{#if showNavbar}
+<!--{#if showNavbar}
     <Navbar />
-{/if}
+{/if}-->
 
 <main class="bg-slate-100 min-h-screen">
     <slot />
